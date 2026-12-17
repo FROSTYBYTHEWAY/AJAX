@@ -1,0 +1,301 @@
+[
+  {
+    "id": 1,
+    "topic": "Товары магазина",
+    "url": "https://dummyjson.com/products/search?q=",
+    "fields": [
+      "title",
+      "price",
+      "rating"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Рецепты блюд",
+    "url": "https://dummyjson.com/recipes/search?q=",
+    "fields": [
+      "name",
+      "cuisine",
+      "prepTimeMinutes"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "Пользователи",
+    "url": "https://dummyjson.com/users/search?q=",
+    "fields": [
+      "firstName",
+      "lastName",
+      "email"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Посты блога",
+    "url": "https://dummyjson.com/posts/search?q=",
+    "fields": [
+      "title",
+      "views",
+      "tags"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Персонажи Rick & Morty",
+    "url": "https://rickandmortyapi.com/api/character/?name=",
+    "fields": [
+      "name",
+      "status",
+      "species"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Локации Rick & Morty",
+    "url": "https://rickandmortyapi.com/api/location/?name=",
+    "fields": [
+      "name",
+      "type",
+      "dimension"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Эпизоды Rick & Morty",
+    "url": "https://rickandmortyapi.com/api/episode/?name=",
+    "fields": [
+      "name",
+      "episode",
+      "air_date"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Сериалы (TVMaze)",
+    "url": "https://api.tvmaze.com/search/shows?q=",
+    "fields": [
+      "show.name",
+      "show.language",
+      "show.rating.average"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Актеры (TVMaze)",
+    "url": "https://api.tvmaze.com/search/people?q=",
+    "fields": [
+      "person.name",
+      "person.country.name"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Книги (Open Library)",
+    "url": "https://openlibrary.org/search.json?q=",
+    "fields": [
+      "title",
+      "author_name",
+      "first_publish_year"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Авторы (Open Library)",
+    "url": "https://openlibrary.org/search/authors.json?q=",
+    "fields": [
+      "name",
+      "top_work",
+      "work_count"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Страны по названию",
+    "url": "https://restcountries.com/v3.1/name/",
+    "fields": [
+      "name.common",
+      "capital",
+      "population"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Страны по столице",
+    "url": "https://restcountries.com/v3.1/capital/",
+    "fields": [
+      "name.common",
+      "region",
+      "area"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Страны по языку",
+    "url": "https://restcountries.com/v3.1/lang/",
+    "fields": [
+      "name.common",
+      "subregion",
+      "population"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Новости космоса",
+    "url": "https://api.spaceflightnewsapi.net/v4/articles/?search=",
+    "fields": [
+      "title",
+      "news_site",
+      "published_at"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Космические блоги",
+    "url": "https://api.spaceflightnewsapi.net/v4/blogs/?search=",
+    "fields": [
+      "title",
+      "news_site",
+      "published_at"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Отчеты МКС",
+    "url": "https://api.spaceflightnewsapi.net/v4/reports/?search=",
+    "fields": [
+      "title",
+      "news_site",
+      "published_at"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Картины (Art Institute)",
+    "url": "https://api.artic.edu/api/v1/artworks/search?q=",
+    "fields": [
+      "title",
+      "id",
+      "api_model"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Репозитории GitHub",
+    "url": "https://api.github.com/search/repositories?q=",
+    "fields": [
+      "full_name",
+      "stargazers_count",
+      "language"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "Пользователи GitHub",
+    "url": "https://api.github.com/search/users?q=",
+    "fields": [
+      "login",
+      "id",
+      "html_url"
+    ]
+  },
+  {
+    "id": 21,
+    "topic": "Университеты мира",
+    "url": "http://universities.hipolabs.com/search?name=",
+    "fields": [
+      "name",
+      "country",
+      "web_pages"
+    ]
+  },
+  {
+    "id": 22,
+    "topic": "Коктейли (CocktailDB)",
+    "url": "https://www.thecocktaildb.com/api/json/v1/1/search.php?s=",
+    "fields": [
+      "strDrink",
+      "strCategory",
+      "strAlcoholic"
+    ]
+  },
+  {
+    "id": 23,
+    "topic": "Блюда (MealDB)",
+    "url": "https://www.themealdb.com/api/json/v1/1/search.php?s=",
+    "fields": [
+      "strMeal",
+      "strCategory",
+      "strArea"
+    ]
+  },
+  {
+    "id": 24,
+    "topic": "Аниме (Jikan API)",
+    "url": "https://api.jikan.moe/v4/anime?q=",
+    "fields": [
+      "title",
+      "score",
+      "episodes"
+    ]
+  },
+  {
+    "id": 25,
+    "topic": "Манга (Jikan API)",
+    "url": "https://api.jikan.moe/v4/manga?q=",
+    "fields": [
+      "title",
+      "score",
+      "chapters"
+    ]
+  },
+  {
+    "id": 26,
+    "topic": "Персонажи аниме (Jikan)",
+    "url": "https://api.jikan.moe/v4/characters?q=",
+    "fields": [
+      "name",
+      "favorites",
+      "mal_id"
+    ]
+  },
+  {
+    "id": 27,
+    "topic": "Города (Open-Meteo Geo)",
+    "url": "https://geocoding-api.open-meteo.com/v1/search?name=",
+    "fields": [
+      "name",
+      "country",
+      "population"
+    ]
+  },
+  {
+    "id": 28,
+    "topic": "Шутки (JokeAPI)",
+    "url": "https://v2.jokeapi.dev/joke/Any?amount=5&contains=",
+    "fields": [
+      "category",
+      "setup/joke",
+      "type"
+    ]
+  },
+  {
+    "id": 29,
+    "topic": "Цитаты (DummyJSON)",
+    "url": "https://dummyjson.com/quotes?limit=30 _(клиентский фильтр)_",
+    "fields": [
+      "quote",
+      "author",
+      "id"
+    ]
+  },
+  {
+    "id": 30,
+    "topic": "Задачи (JSONPlaceholder)",
+    "url": "https://jsonplaceholder.typicode.com/todos _(клиентский фильтр)_",
+    "fields": [
+      "title",
+      "completed",
+      "userId"
+    ]
+  }
+]
