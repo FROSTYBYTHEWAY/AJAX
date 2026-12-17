@@ -1,301 +1,302 @@
 [
   {
     "id": 1,
-    "topic": "Товары магазина",
-    "url": "https://dummyjson.com/products/search?q=",
-    "fields": [
-      "title",
-      "price",
-      "rating"
+    "entity": "Задачи (DummyJSON)",
+    "base": "https://dummyjson.com/todos",
+    "extra": "https://dummyjson.com/users/1",
+    "payload": [
+      "todo",
+      "completed"
     ]
   },
   {
     "id": 2,
-    "topic": "Рецепты блюд",
-    "url": "https://dummyjson.com/recipes/search?q=",
-    "fields": [
-      "name",
-      "cuisine",
-      "prepTimeMinutes"
+    "entity": "Товары (DummyJSON)",
+    "base": "https://dummyjson.com/products",
+    "extra": "https://dummyjson.com/products/categories",
+    "payload": [
+      "title, price",
+      "price"
     ]
   },
   {
     "id": 3,
-    "topic": "Пользователи",
-    "url": "https://dummyjson.com/users/search?q=",
-    "fields": [
-      "firstName",
-      "lastName",
-      "email"
+    "entity": "Посты (DummyJSON)",
+    "base": "https://dummyjson.com/posts",
+    "extra": "https://dummyjson.com/users/2",
+    "payload": [
+      "title, body",
+      "title"
     ]
   },
   {
     "id": 4,
-    "topic": "Посты блога",
-    "url": "https://dummyjson.com/posts/search?q=",
-    "fields": [
-      "title",
-      "views",
-      "tags"
+    "entity": "Комментарии (DummyJSON)",
+    "base": "https://dummyjson.com/comments",
+    "extra": "https://dummyjson.com/posts/1",
+    "payload": [
+      "body",
+      "body"
     ]
   },
   {
     "id": 5,
-    "topic": "Персонажи Rick & Morty",
-    "url": "https://rickandmortyapi.com/api/character/?name=",
-    "fields": [
-      "name",
-      "status",
-      "species"
+    "entity": "Пользователи (DummyJSON)",
+    "base": "https://dummyjson.com/users",
+    "extra": "https://dummyjson.com/quotes/random",
+    "payload": [
+      "firstName, lastName",
+      "age"
     ]
   },
   {
     "id": 6,
-    "topic": "Локации Rick & Morty",
-    "url": "https://rickandmortyapi.com/api/location/?name=",
-    "fields": [
-      "name",
-      "type",
-      "dimension"
+    "entity": "Посты (JSONPlaceholder)",
+    "base": "https://jsonplaceholder.typicode.com/posts",
+    "extra": "https://jsonplaceholder.typicode.com/users/1",
+    "payload": [
+      "title, body",
+      "title"
     ]
   },
   {
     "id": 7,
-    "topic": "Эпизоды Rick & Morty",
-    "url": "https://rickandmortyapi.com/api/episode/?name=",
-    "fields": [
-      "name",
-      "episode",
-      "air_date"
+    "entity": "Задачи (JSONPlaceholder)",
+    "base": "https://jsonplaceholder.typicode.com/todos",
+    "extra": "https://jsonplaceholder.typicode.com/users/2",
+    "payload": [
+      "title",
+      "completed"
     ]
   },
   {
     "id": 8,
-    "topic": "Сериалы (TVMaze)",
-    "url": "https://api.tvmaze.com/search/shows?q=",
-    "fields": [
-      "show.name",
-      "show.language",
-      "show.rating.average"
+    "entity": "Альбомы (JSONPlaceholder)",
+    "base": "https://jsonplaceholder.typicode.com/albums",
+    "extra": "https://jsonplaceholder.typicode.com/users/3",
+    "payload": [
+      "title",
+      "title"
     ]
   },
   {
     "id": 9,
-    "topic": "Актеры (TVMaze)",
-    "url": "https://api.tvmaze.com/search/people?q=",
-    "fields": [
-      "person.name",
-      "person.country.name"
+    "entity": "Комментарии (JSONPlaceholder)",
+    "base": "https://jsonplaceholder.typicode.com/comments",
+    "extra": "https://jsonplaceholder.typicode.com/posts/2",
+    "payload": [
+      "name, body",
+      "body"
     ]
   },
   {
     "id": 10,
-    "topic": "Книги (Open Library)",
-    "url": "https://openlibrary.org/search.json?q=",
-    "fields": [
-      "title",
-      "author_name",
-      "first_publish_year"
+    "entity": "Пользователи (JSONPlaceholder)",
+    "base": "https://jsonplaceholder.typicode.com/users",
+    "extra": "https://jsonplaceholder.typicode.com/todos/1",
+    "payload": [
+      "name, email",
+      "phone"
     ]
   },
   {
     "id": 11,
-    "topic": "Авторы (Open Library)",
-    "url": "https://openlibrary.org/search/authors.json?q=",
-    "fields": [
-      "name",
-      "top_work",
-      "work_count"
+    "entity": "Задачи юзера 1 (DummyJSON)",
+    "base": "https://dummyjson.com/todos/user/1 (POST на /todos/add)",
+    "extra": "https://dummyjson.com/users/1",
+    "payload": [
+      "todo",
+      "completed"
     ]
   },
   {
     "id": 12,
-    "topic": "Страны по названию",
-    "url": "https://restcountries.com/v3.1/name/",
-    "fields": [
-      "name.common",
-      "capital",
-      "population"
+    "entity": "Задачи юзера 5 (DummyJSON)",
+    "base": "https://dummyjson.com/todos/user/5 (POST на /todos/add)",
+    "extra": "https://dummyjson.com/users/5",
+    "payload": [
+      "todo",
+      "completed"
     ]
   },
   {
     "id": 13,
-    "topic": "Страны по столице",
-    "url": "https://restcountries.com/v3.1/capital/",
-    "fields": [
-      "name.common",
-      "region",
-      "area"
+    "entity": "Посты юзера 3 (DummyJSON)",
+    "base": "https://dummyjson.com/posts/user/3 (POST на /posts/add)",
+    "extra": "https://dummyjson.com/users/3",
+    "payload": [
+      "title",
+      "title"
     ]
   },
   {
     "id": 14,
-    "topic": "Страны по языку",
-    "url": "https://restcountries.com/v3.1/lang/",
-    "fields": [
-      "name.common",
-      "subregion",
-      "population"
+    "entity": "Посты юзера 7 (DummyJSON)",
+    "base": "https://dummyjson.com/posts/user/7 (POST на /posts/add)",
+    "extra": "https://dummyjson.com/users/7",
+    "payload": [
+      "title",
+      "reactions"
     ]
   },
   {
     "id": 15,
-    "topic": "Новости космоса",
-    "url": "https://api.spaceflightnewsapi.net/v4/articles/?search=",
-    "fields": [
-      "title",
-      "news_site",
-      "published_at"
+    "entity": "Товары: смартфоны",
+    "base": "https://dummyjson.com/products/category/smartphones (POST на /products/add)",
+    "extra": "https://dummyjson.com/quotes/1",
+    "payload": [
+      "title, price",
+      "price"
     ]
   },
   {
     "id": 16,
-    "topic": "Космические блоги",
-    "url": "https://api.spaceflightnewsapi.net/v4/blogs/?search=",
-    "fields": [
-      "title",
-      "news_site",
-      "published_at"
+    "entity": "Товары: ноутбуки",
+    "base": "https://dummyjson.com/products/category/laptops (POST на /products/add)",
+    "extra": "https://dummyjson.com/quotes/2",
+    "payload": [
+      "title, price",
+      "title"
     ]
   },
   {
     "id": 17,
-    "topic": "Отчеты МКС",
-    "url": "https://api.spaceflightnewsapi.net/v4/reports/?search=",
-    "fields": [
-      "title",
-      "news_site",
-      "published_at"
+    "entity": "Товары: мебель",
+    "base": "https://dummyjson.com/products/category/furniture (POST на /products/add)",
+    "extra": "https://dummyjson.com/quotes/3",
+    "payload": [
+      "title, price",
+      "price"
     ]
   },
   {
     "id": 18,
-    "topic": "Картины (Art Institute)",
-    "url": "https://api.artic.edu/api/v1/artworks/search?q=",
-    "fields": [
-      "title",
-      "id",
-      "api_model"
+    "entity": "Товары: продукты",
+    "base": "https://dummyjson.com/products/category/groceries (POST на /products/add)",
+    "extra": "https://dummyjson.com/quotes/4",
+    "payload": [
+      "title, price",
+      "stock"
     ]
   },
   {
     "id": 19,
-    "topic": "Репозитории GitHub",
-    "url": "https://api.github.com/search/repositories?q=",
-    "fields": [
-      "full_name",
-      "stargazers_count",
-      "language"
+    "entity": "Комментарии к посту 5",
+    "base": "https://dummyjson.com/comments/post/5 (POST на /comments/add)",
+    "extra": "https://dummyjson.com/posts/5",
+    "payload": [
+      "body",
+      "body"
     ]
   },
   {
     "id": 20,
-    "topic": "Пользователи GitHub",
-    "url": "https://api.github.com/search/users?q=",
-    "fields": [
-      "login",
-      "id",
-      "html_url"
+    "entity": "Комментарии к посту 10",
+    "base": "https://dummyjson.com/comments/post/10 (POST на /comments/add)",
+    "extra": "https://dummyjson.com/posts/10",
+    "payload": [
+      "body",
+      "body"
     ]
   },
   {
     "id": 21,
-    "topic": "Университеты мира",
-    "url": "http://universities.hipolabs.com/search?name=",
-    "fields": [
-      "name",
-      "country",
-      "web_pages"
+    "entity": "Посты юзера 4 (JPH)",
+    "base": "https://jsonplaceholder.typicode.com/posts?userId=4",
+    "extra": "https://jsonplaceholder.typicode.com/users/4",
+    "payload": [
+      "title, body",
+      "title"
     ]
   },
   {
     "id": 22,
-    "topic": "Коктейли (CocktailDB)",
-    "url": "https://www.thecocktaildb.com/api/json/v1/1/search.php?s=",
-    "fields": [
-      "strDrink",
-      "strCategory",
-      "strAlcoholic"
+    "entity": "Посты юзера 5 (JPH)",
+    "base": "https://jsonplaceholder.typicode.com/posts?userId=5",
+    "extra": "https://jsonplaceholder.typicode.com/users/5",
+    "payload": [
+      "title, body",
+      "body"
     ]
   },
   {
     "id": 23,
-    "topic": "Блюда (MealDB)",
-    "url": "https://www.themealdb.com/api/json/v1/1/search.php?s=",
-    "fields": [
-      "strMeal",
-      "strCategory",
-      "strArea"
+    "entity": "Задачи юзера 6 (JPH)",
+    "base": "https://jsonplaceholder.typicode.com/todos?userId=6",
+    "extra": "https://jsonplaceholder.typicode.com/users/6",
+    "payload": [
+      "title",
+      "completed"
     ]
   },
   {
     "id": 24,
-    "topic": "Аниме (Jikan API)",
-    "url": "https://api.jikan.moe/v4/anime?q=",
-    "fields": [
+    "entity": "Задачи юзера 7 (JPH)",
+    "base": "https://jsonplaceholder.typicode.com/todos?userId=7",
+    "extra": "https://jsonplaceholder.typicode.com/users/7",
+    "payload": [
       "title",
-      "score",
-      "episodes"
+      "completed"
     ]
   },
   {
     "id": 25,
-    "topic": "Манга (Jikan API)",
-    "url": "https://api.jikan.moe/v4/manga?q=",
-    "fields": [
+    "entity": "Альбомы юзера 8 (JPH)",
+    "base": "https://jsonplaceholder.typicode.com/albums?userId=8",
+    "extra": "https://jsonplaceholder.typicode.com/users/8",
+    "payload": [
       "title",
-      "score",
-      "chapters"
+      "title"
     ]
   },
   {
     "id": 26,
-    "topic": "Персонажи аниме (Jikan)",
-    "url": "https://api.jikan.moe/v4/characters?q=",
-    "fields": [
-      "name",
-      "favorites",
-      "mal_id"
+    "entity": "Альбомы юзера 9 (JPH)",
+    "base": "https://jsonplaceholder.typicode.com/albums?userId=9",
+    "extra": "https://jsonplaceholder.typicode.com/users/9",
+    "payload": [
+      "title",
+      "title"
     ]
   },
   {
     "id": 27,
-    "topic": "Города (Open-Meteo Geo)",
-    "url": "https://geocoding-api.open-meteo.com/v1/search?name=",
-    "fields": [
-      "name",
-      "country",
-      "population"
+    "entity": "Комментарии к посту 3 (JPH)",
+    "base": "https://jsonplaceholder.typicode.com/comments?postId=3",
+    "extra": "https://jsonplaceholder.typicode.com/posts/3",
+    "payload": [
+      "name, body",
+      "body"
     ]
   },
   {
     "id": 28,
-    "topic": "Шутки (JokeAPI)",
-    "url": "https://v2.jokeapi.dev/joke/Any?amount=5&contains=",
-    "fields": [
-      "category",
-      "setup/joke",
-      "type"
+    "entity": "Комментарии к посту 4 (JPH)",
+    "base": "https://jsonplaceholder.typicode.com/comments?postId=4",
+    "extra": "https://jsonplaceholder.typicode.com/posts/4",
+    "payload": [
+      "name, body",
+      "name"
     ]
   },
   {
     "id": 29,
-    "topic": "Цитаты (DummyJSON)",
-    "url": "https://dummyjson.com/quotes?limit=30 _(клиентский фильтр)_",
-    "fields": [
-      "quote",
-      "author",
-      "id"
+    "entity": "Товары (лимит 8)",
+    "base": "https://dummyjson.com/products?limit=8 (POST на /products/add)",
+    "extra": "https://dummyjson.com/users/4",
+    "payload": [
+      "title, brand",
+      "price"
     ]
   },
   {
     "id": 30,
-    "topic": "Задачи (JSONPlaceholder)",
-    "url": "https://jsonplaceholder.typicode.com/todos _(клиентский фильтр)_",
-    "fields": [
-      "title",
-      "completed",
-      "userId"
+    "entity": "Задачи (лимит 8)",
+    "base": "https://dummyjson.com/todos?limit=8 (POST на /todos/add)",
+    "extra": "https://dummyjson.com/users/8",
+    "payload": [
+      "todo",
+      "completed"
     ]
   }
 ]
