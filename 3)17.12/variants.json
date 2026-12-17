@@ -1,0 +1,300 @@
+[
+  {
+    "id": 1,
+    "topic": "Каталог товаров",
+    "url": "https://dummyjson.com/products?limit=6&skip=",
+    "fields": [
+      "title",
+      "price",
+      "category"
+    ]
+  },
+  {
+    "id": 2,
+    "topic": "Каталог рецептов",
+    "url": "https://dummyjson.com/recipes?limit=6&skip=",
+    "fields": [
+      "name",
+      "cuisine",
+      "difficulty"
+    ]
+  },
+  {
+    "id": 3,
+    "topic": "База пользователей",
+    "url": "https://dummyjson.com/users?limit=6&skip=",
+    "fields": [
+      "firstName",
+      "lastName",
+      "company.name"
+    ]
+  },
+  {
+    "id": 4,
+    "topic": "Лента постов",
+    "url": "https://dummyjson.com/posts?limit=6&skip=",
+    "fields": [
+      "title",
+      "views",
+      "tags"
+    ]
+  },
+  {
+    "id": 5,
+    "topic": "Сборник цитат",
+    "url": "https://dummyjson.com/quotes?limit=8&skip=",
+    "fields": [
+      "quote",
+      "author",
+      "id"
+    ]
+  },
+  {
+    "id": 6,
+    "topic": "Список задач",
+    "url": "https://dummyjson.com/todos?limit=8&skip=",
+    "fields": [
+      "todo",
+      "completed",
+      "userId"
+    ]
+  },
+  {
+    "id": 7,
+    "topic": "Комментарии",
+    "url": "https://dummyjson.com/comments?limit=8&skip=",
+    "fields": [
+      "body",
+      "user.username",
+      "likes"
+    ]
+  },
+  {
+    "id": 8,
+    "topic": "Персонажи Rick & Morty",
+    "url": "https://rickandmortyapi.com/api/character?page=",
+    "fields": [
+      "name",
+      "status",
+      "species"
+    ]
+  },
+  {
+    "id": 9,
+    "topic": "Локации Rick & Morty",
+    "url": "https://rickandmortyapi.com/api/location?page=",
+    "fields": [
+      "name",
+      "type",
+      "dimension"
+    ]
+  },
+  {
+    "id": 10,
+    "topic": "Эпизоды Rick & Morty",
+    "url": "https://rickandmortyapi.com/api/episode?page=",
+    "fields": [
+      "name",
+      "episode",
+      "air_date"
+    ]
+  },
+  {
+    "id": 11,
+    "topic": "Новости космоса",
+    "url": "https://api.spaceflightnewsapi.net/v4/articles/?limit=6&offset=",
+    "fields": [
+      "title",
+      "news_site",
+      "published_at"
+    ]
+  },
+  {
+    "id": 12,
+    "topic": "Блоги о космосе",
+    "url": "https://api.spaceflightnewsapi.net/v4/blogs/?limit=6&offset=",
+    "fields": [
+      "title",
+      "news_site",
+      "published_at"
+    ]
+  },
+  {
+    "id": 13,
+    "topic": "Отчеты МКС",
+    "url": "https://api.spaceflightnewsapi.net/v4/reports/?limit=6&offset=",
+    "fields": [
+      "title",
+      "news_site",
+      "published_at"
+    ]
+  },
+  {
+    "id": 14,
+    "topic": "Покемоны (PokéAPI)",
+    "url": "https://pokeapi.co/api/v2/pokemon?limit=8&offset=",
+    "fields": [
+      "name",
+      "url"
+    ]
+  },
+  {
+    "id": 15,
+    "topic": "Ягоды (PokéAPI)",
+    "url": "https://pokeapi.co/api/v2/berry?limit=8&offset=",
+    "fields": [
+      "name",
+      "url"
+    ]
+  },
+  {
+    "id": 16,
+    "topic": "Картины (Art Institute)",
+    "url": "https://api.artic.edu/api/v1/artworks?limit=6&page=",
+    "fields": [
+      "title",
+      "artist_title",
+      "date_display"
+    ]
+  },
+  {
+    "id": 17,
+    "topic": "Аниме (Jikan API)",
+    "url": "https://api.jikan.moe/v4/anime?limit=6&page=",
+    "fields": [
+      "title",
+      "score",
+      "year"
+    ]
+  },
+  {
+    "id": 18,
+    "topic": "Манга (Jikan API)",
+    "url": "https://api.jikan.moe/v4/manga?limit=6&page=",
+    "fields": [
+      "title",
+      "score",
+      "chapters"
+    ]
+  },
+  {
+    "id": 19,
+    "topic": "Посты (JSONPlaceholder)",
+    "url": "https://jsonplaceholder.typicode.com/posts?_limit=6&_page=",
+    "fields": [
+      "title",
+      "body",
+      "id"
+    ]
+  },
+  {
+    "id": 20,
+    "topic": "Альбомы (JSONPlaceholder)",
+    "url": "https://jsonplaceholder.typicode.com/albums?_limit=8&_page=",
+    "fields": [
+      "title",
+      "userId",
+      "id"
+    ]
+  },
+  {
+    "id": 21,
+    "topic": "Задачи (JSONPlaceholder)",
+    "url": "https://jsonplaceholder.typicode.com/todos?_limit=8&_page=",
+    "fields": [
+      "title",
+      "completed",
+      "id"
+    ]
+  },
+  {
+    "id": 22,
+    "topic": "Фото (JSONPlaceholder)",
+    "url": "https://jsonplaceholder.typicode.com/photos?_limit=6&_page=",
+    "fields": [
+      "title",
+      "albumId",
+      "thumbnailUrl"
+    ]
+  },
+  {
+    "id": 23,
+    "topic": "Книги JS (Open Library)",
+    "url": "https://openlibrary.org/search.json?q=javascript&limit=6&page=",
+    "fields": [
+      "title",
+      "author_name",
+      "first_publish_year"
+    ]
+  },
+  {
+    "id": 24,
+    "topic": "Книги Python (Open Library)",
+    "url": "https://openlibrary.org/search.json?q=python&limit=6&page=",
+    "fields": [
+      "title",
+      "author_name",
+      "first_publish_year"
+    ]
+  },
+  {
+    "id": 25,
+    "topic": "Книги Web (Open Library)",
+    "url": "https://openlibrary.org/search.json?q=web&limit=6&page=",
+    "fields": [
+      "title",
+      "author_name",
+      "first_publish_year"
+    ]
+  },
+  {
+    "id": 26,
+    "topic": "Репозитории JS (GitHub)",
+    "url": "https://api.github.com/search/repositories?q=javascript&per_page=6&page=",
+    "fields": [
+      "full_name",
+      "stargazers_count",
+      "language"
+    ]
+  },
+  {
+    "id": 27,
+    "topic": "Репозитории React (GitHub)",
+    "url": "https://api.github.com/search/repositories?q=react&per_page=6&page=",
+    "fields": [
+      "full_name",
+      "stargazers_count",
+      "language"
+    ]
+  },
+  {
+    "id": 28,
+    "topic": "Пивоварни США (OpenBrewery)",
+    "url": "https://api.openbrewerydb.org/v1/breweries?per_page=6&page=",
+    "fields": [
+      "name",
+      "city",
+      "brewery_type"
+    ]
+  },
+  {
+    "id": 29,
+    "topic": "Сериалы (TVMaze)",
+    "url": "https://api.tvmaze.com/shows?page= (слайс по 8 на клиенте)",
+    "fields": [
+      "name",
+      "language",
+      "rating.average"
+    ]
+  },
+  {
+    "id": 30,
+    "topic": "Товары: красота",
+    "url": "https://dummyjson.com/products/category/beauty?limit=4&skip=",
+    "fields": [
+      "title",
+      "price",
+      "rating"
+    ]
+  }
+]
