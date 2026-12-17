@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>18.12 — Билет №8</title>
+  <style>
+    :root{font:16px/1.5 system-ui;color-scheme:light dark}body{max-width:980px;margin:32px auto;padding:0 18px;background:#111827;color:#e5e7eb}header,section,.card{background:#1f2937;border:1px solid #374151;border-radius:12px;padding:18px;margin:12px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}label{display:block;margin:10px 0}input,button{font:inherit;padding:9px 12px;border-radius:8px;border:1px solid #4b5563;background:#111827;color:inherit}input{width:100%;box-sizing:border-box}button{cursor:pointer;background:#2563eb;border:0}button:disabled{opacity:.5}.muted{color:#9ca3af}.error{color:#fca5a5}.qa{border-left:3px solid #3b82f6;padding:8px 14px;margin:10px 0}.row{display:flex;gap:10px;align-items:end;flex-wrap:wrap}
+  </style>
+</head>
+<body>
+  <header><h1>Практическая работа 18.12 — билет №8</h1><p>Здесь выполнен только билет №8.</p></header>
+  <section><h2>Теоретические вопросы</h2><div id="theory">Загрузка ответов…</div></section>
+  <section><h2>1. Живой поиск сериалов</h2><p>TVMaze · debounce 400 мс · отмена устаревших запросов.</p><label>Название сериала <input id="search" type="search" placeholder="Например, The Office"></label><p id="searchStatus" class="muted">Введите запрос для поиска</p><div id="shows" class="grid"></div></section>
+  <section><h2>2. Добавление товара</h2><p>DummyJSON · проверка названия и положительной цены · блокировка кнопки на время запроса.</p><form id="productForm"><label>Название товара <input name="title" required maxlength="120"></label><label>Цена &gt; 0 <input name="price" type="number" min="0.01" step="0.01" required></label><button id="submit" type="submit">Добавить товар</button></form><p id="createStatus" class="muted"></p><div id="created" class="grid"></div></section>
+  <script src="app.js"></script>
+</body>
+</html>
